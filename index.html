@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Berburu Ikan, Dapat Ampas - Eksklusif Cerpen</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      /* Optimasi font agar nyaman dibaca seperti artikel premium */
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-gray-100 text-neutral-900 min-h-screen flex items-center justify-center p-4 transition-all duration-300"
+  >
+    <div
+      id="music-control"
+      class="fixed top-4 right-4 z-50 bg-white/90 backdrop-blur-md border border-neutral-100 px-4 py-2 rounded-full shadow-sm flex items-center space-x-3 hidden"
+    >
+      <div class="flex space-x-0.5 items-center justify-center h-3">
+        <span
+          class="w-0.5 h-2 rounded-full bg-neutral-400 animate-bounce"
+        ></span>
+        <span
+          class="w-0.5 h-3 rounded-full bg-neutral-500 animate-bounce [animation-delay:0.2s]"
+        ></span>
+        <span
+          class="w-0.5 h-1.5 rounded-full bg-neutral-400 animate-bounce [animation-delay:0.4s]"
+        ></span>
+      </div>
+      <span class="text-xs font-medium text-neutral-500">Musik Latar</span>
+      <button
+        onclick="toggleMute()"
+        id="mute-btn"
+        class="text-xs bg-neutral-900 hover:bg-neutral-800 text-white px-3 py-1 rounded-full font-medium transition-colors cursor-pointer"
+      >
+        Nyalakan
+      </button>
+    </div>
+
+    <div
+      id="token-section"
+      class="max-w-md w-full bg-white p-8 rounded-2xl shadow-sm border border-neutral-100 text-center transition-all"
+    >
+      <h1 class="text-xl font-bold tracking-tight mb-2 text-neutral-900">
+        Berburu Ikan, Dapat Ampas
+      </h1>
+      <p class="text-sm text-neutral-400 mb-6">
+        Seorang pemuda yang menceritakan tingkah lakunya ketika masih kecil saat
+        menangkap ikan dengan tiga teman masa kecilnya di sungai saat itu.
+      </p>
+      
+      <div class="space-y-4">
+          <input
+          type="text"
+          id="token-input"
+          placeholder="Masukkan Token"
+          class="w-full px-4 py-2 border border-neutral-200 rounded-xl text-center focus:outline-none focus:ring-2 focus:ring-neutral-900 transition-all uppercase tracking-wider font-semibold text-xs"
+          />
+          
+          <p id="error-msg" class="text-xs text-red-500 hidden font-medium">
+            Token salah atau tidak valid! Coba periksa kembali.
+          </p>
+          
+        <button
+          onclick="verifikasiToken()"
+          class="w-full bg-neutral-900 hover:bg-neutral-800 text-white font-medium py-2 rounded-xl transition-colors cursor-pointer text-xs"
+        >
+          Baca Cerita
+        </button>
+        <a href="/" class="text-sm text-blue-400">Belum punya Token?</a>
+      </div>
+    </div>
+
+    <div
+      id="story-section"
+      class="max-w-2xl w-full bg-white mx-auto p-8 rounded-2xl shadow-sm border border-neutral-100 hidden my-8 transition-all"
+    >
+      <h1
+        class="text-2xl font-extrabold tracking-tight text-neutral-900 mb-8 text-center leading-tight"
+      >
+        Berburu Ikan, Dapat Ampas
+      </h1>
+
+      <div
+        class="max-w-none text-neutral-700 leading-relaxed space-y-5 text-justify text-[15px]"
+      >
+        <p>
+          Sore itu, matahari gak terlalu terik. Arus sungai kecil di dekat
+          kampung kami mengalir tenang. Lebarnya cuma sekitar satu setengah
+          meter, tapi airnya super jernih sampai-sampai dasar sungai yang
+          sedikit kebiruan bisa kelihatan jelas. Bagi kami bertiga—gua, Lutfi,
+          dan Rifki—sungai ini adalah arena bermain paling mewah.
+        </p>
+
+        <p>Sore itu misi kami cuma satu: berburu ikan.</p>
+
+        <p>
+          Tapi, kami bukan pemancing amatir yang modal joran dan umpan cacing.
+          Kami punya metode yang jauh lebih ekstrem dan butuh
+          <em>skill</em> dewa: menangkap ikan dengan tangan kosong. Modal kami
+          cuma kaos oblong, celana pendek, dan satu wadah plastik buat tempat
+          ikan nanti.
+        </p>
+
+        <p>
+          Cara mainnya butuh kerja sama tim. Begitu melihat ada pergerakan ikan
+          di air jernih itu, kami bakal pelan-pelan mengepungnya. Dengan gerakan
+          tangan yang halus di dalam air, kami giring ikan-ikan itu ke tepi
+          sungai atau ke sela-sela bebatuan. Begitu si ikan terpojok,
+          <em>hap!</em> Kedua tangan kami langsung mengungkungnya. Sensasi pas
+          kulit ikan yang licin itu meronta di telapak tangan kami... beuh, gak
+          ada tandingannya!
+        </p>
+
+        <p>
+          Dua jam berlalu. Kami asyik mondar-mandir dengan posisi setengah
+          jongkok. Menatap tajam ke dalam air berjam-jam ternyata menguras
+          tenaga juga.
+        </p>
+
+        <p>
+          Si Lutfi mulai mengeluh. "Aduh, pinggang gua mau copot nih, jongkok
+          mulu dari tadi," gerutunya sambil memegangi punggung.
+        </p>
+
+        <p>
+          Gua sama Rifki cuma ketawa kecil sambil tetep fokus nyari ikan. Lutfi
+          yang udah gak tahan akhirnya menepi ke arah hamparan bebatuan di
+          pinggir sungai. Di dekat batu-batu itu, ada tumpukan daun-daun kering
+          yang hanyut dan tersangkut. Kelihatannya empuk dan nyaman buat
+          selonjoran.
+        </p>
+
+        <p>
+          Tanpa mikir panjang, tanpa tengok kanan-kiri, Lutfi langsung
+          menjatuhkan pantatnya ke atas hamparan daun itu. *Plok!* Dia menghela
+          napas lega.
+        </p>
+
+        <p>Tapi kelegaannya cuma bertahan tiga detik.</p>
+
+        <p>
+          Gua sama Rifki yang tadinya lagi fokus ke air, tiba-tiba mencium aroma
+          yang... agak asing di hidung. Bukan bau lumpur sungai, bukan juga bau
+          lumut. Bau ini lebih pekat dan sangat familiar di dunia toilet.
+        </p>
+
+        <p>
+          Gua menoleh ke arah Lutfi. Di saat yang sama, Lutfi juga ngerasa ada
+          yang aneh. Pas dia agak bergeser, pandangan gua langsung tertuju ke
+          selembar daun besar yang tadi didudukin sama dia. Di atas daun itu,
+          ada pemandangan yang bikin waktu seolah berhenti berputar.
+        </p>
+
+        <p>
+          Ada "ranjau darat" alias tahi manusia yang masih hangat, nempel dengan
+          sempurna di daun tersebut. Dan tebak di mana sisanya? Yak, bener
+          banget. Udah sukses berpindah lapak ke bagian belakang celana pendek
+          si Lutfi.
+        </p>
+
+        <p>
+          Seketika sungai yang tadinya tenang langsung pecah sama suara tawa gua
+          dan Rifki. "HAHAHA! GILA LU LUT, LU NGEDUDUKIN TAHI!" teriak Rifki
+          sambil megangin perutnya yang kram karena kebanyakan ketawa. Gua
+          sampai jongkok lagi bukan karena nyari ikan, tapi karena lemes ketawa
+          sampai keluar air mata. Antara kasihan, jijik, tapi kocaknya gak
+          ketolongan.
+        </p>
+
+        <p>
+          Lutfi langsung loncat dengan muka pucat campur pasrah. Mukanya
+          langsung ditekuk.
+        </p>
+
+        <p>
+          Misi berburu ikan sore itu resmi dibubarkan. Wadah plastik yang kami
+          bawa dari rumah kosong melompong—gak ada satu ekor ikan pun di
+          dalamnya. Tapi gak apa-apa, kami dapet "oleh-oleh" yang jauh lebih
+          berharga malam itu.
+        </p>
+
+        <p>
+          Jarak sungai ke rumah si Lutfi kebetulan gak terlalu jauh, lumayan
+          dekat. Akhirnya, gua sama Rifki dengan setia (sambil tetep jaga jarak
+          aman sekitar dua meter di belakangnya karena baunya semriwing)
+          nganterin Lutfi pulang ke rumahnya bak pengawal pribadi. Begitu
+          sampai, dia langsung lari ke kamar mandi buat ritual pembersihan
+          massal, mandi, dan ganti baju.
+        </p>
+
+        <p>
+          Kami pulang dengan tangan hampa, tapi rahang kami pegal karena gak
+          berhenti ketawa sepanjang jalan. Sebuah pelajaran berharga dari alam
+          sore itu: sebelum duduk, pastikan daun yang kamu pilih bebas dari
+          ranjau masyarakat.
+        </p>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-neutral-100 text-center">
+        <button
+          onclick="lockStory()"
+          class="text-xs text-neutral-400 hover:text-neutral-600 underline transition-colors cursor-pointer"
+        >
+          Kunci Kembali Halaman
+        </button>
+      </div>
+    </div>
+
+    <div id="youtube-player" class="hidden"></div>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script>
+      // Daftar token akses yang valid (Silakan tambah/ubah sesuka lu)
+      const VALID_TOKENS = ["KICAUMANIA", "NANGKAPIKAN", "MASAKECIL"];
+      let player;
+
+      // Inisialisasi YouTube Player tersembunyi menggunakan ID
+      function onYouTubeIframeAPIReady() {
+        player = new YT.Player("youtube-player", {
+          height: "0",
+          width: "0",
+          videoId: "xjjpTuG9GyU",
+          playerVars: {
+            autoplay: 1,
+            loop: 1,
+            playlist: "xjjpTuG9GyU",
+            controls: 0,
+            showinfo: 0,
+            rel: 0,
+          },
+          events: {
+            onReady: onPlayerReady,
+          },
+        });
+      }
+
+      function onPlayerReady(event) {
+        // Wajib di-mute di awal demi mematuhi Autoplay Policy browser modern
+        event.target.mute();
+        event.target.playVideo();
+      }
+
+      // Fungsi Tombol On/Off Suara Musik
+      function toggleMute() {
+        const btn = document.getElementById("mute-btn");
+        if (player && player.isMuted()) {
+          player.unMute();
+          player.setVolume(35);
+          btn.innerText = "Senyapkan";
+          // Menggunakan className langsung agar aman di Tailwind v4 runtime
+          btn.className =
+            "text-xs bg-neutral-100 hover:bg-neutral-200 text-neutral-600 px-3 py-1 rounded-full font-medium transition-colors cursor-pointer";
+        } else if (player) {
+          player.mute();
+          btn.innerText = "Nyalakan";
+          btn.className =
+            "text-xs bg-neutral-900 hover:bg-neutral-800 text-white px-3 py-1 rounded-full font-medium transition-colors cursor-pointer";
+        }
+      }
+
+      // Validasi Token Gate
+      function verifikasiToken() {
+        const inputToken = document
+          .getElementById("token-input")
+          .value.trim()
+          .toUpperCase();
+        const errorMsg = document.getElementById("error-msg");
+        const tokenSection = document.getElementById("token-section");
+        const storySection = document.getElementById("story-section");
+        const musicControl = document.getElementById("music-control");
+
+        if (VALID_TOKENS.includes(inputToken)) {
+          errorMsg.classList.add("hidden");
+          tokenSection.classList.add("hidden");
+          storySection.classList.remove("hidden");
+          musicControl.classList.remove("hidden"); // Memunculkan tombol kontrol musik
+          document.body.classList.remove(
+            "flex",
+            "items-center",
+            "justify-center",
+          );
+
+          // PENTING: Buka kunci audio di sini memanfaatkan klik tombol "Baca Cerita"
+          if (player && typeof player.playVideo === "function") {
+            player.unMute(); // Langsung bunyikan musik
+            player.setVolume(35); // Set volume biar ga kekencangan
+            player.playVideo();
+            
+            // Sekaligus ubah tampilan tombol musik menjadi "Senyapkan"
+            const btn = document.getElementById("mute-btn");
+            btn.innerText = "Senyapkan";
+            btn.className = "text-xs bg-neutral-100 hover:bg-neutral-200 text-neutral-600 px-3 py-1 rounded-full font-medium transition-colors cursor-pointer";
+          }
+        } else {
+          errorMsg.classList.remove("hidden");
+
+          setTimeout(() => {
+            errorMsg.classList.add("hidden")
+          }, 2000);
+        }
+      }
+
+      // Kunci Kembali Halaman (Reset State)
+      function lockStory() {
+        document.getElementById("token-input").value = "";
+        document.getElementById("token-section").classList.remove("hidden");
+        document.getElementById("story-section").classList.add("hidden");
+        document.getElementById("music-control").classList.add("hidden");
+        if (player && typeof player.mute === "function") {
+          player.mute();
+        }
+        document.body.classList.add("flex", "items-center", "justify-center");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
